@@ -1,8 +1,6 @@
 # Consistency-Models-for-Diffusion-Based-Time-Series-Modeling-Applications
 EE5260 Project
 
-# Consistency Models for Diffusion-Based Time Series Modeling Applications
-
 This project implements a diffusion-based transformer pipeline for time-series modeling with consistency distillation for fast sampling and transfer learning for forecasting. The workflow covers TSF parsing, windowing/patchification, diffusion pretraining, consistency distillation, and forecasting fine‑tuning.
 
 ## Project Structure
